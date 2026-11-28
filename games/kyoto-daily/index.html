@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FCF9F2" />
+    <meta
+      name="description"
+      content="看一张照片，猜一个京都地点。每天三道小题，和 kyotooo 一起重新发现京都。"
+    />
+    <title>京都一景 · kyotooo</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230A2D56'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='39' fill='%23FCF9F2'%3E京%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a
+        class="brand"
+        href="https://kyotooo.com"
+        target="_blank"
+        rel="noopener"
+        aria-label="打开 kyotooo 京圈论坛"
+      >
+        <span class="brand-mark" aria-hidden="true">京</span>
+        <span class="wordmark">kyotooo<span class="brand-dot">.</span></span>
+        <span class="brand-divider"></span
+        ><span class="brand-label">京圈小游</span>
+      </a>
+      <button class="text-button help-trigger" id="help-button">
+        <span class="help-icon" aria-hidden="true">?</span> 怎么玩
+      </button>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <footer class="site-footer">
+      <span>在京都，发现一点熟悉以外。</span>
+      <div>
+        <span class="demo-tag">试玩版 · 5 个地点</span
+        ><button class="text-button" id="credits-button">照片来源</button>
+      </div>
+    </footer>
+    <dialog id="info-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-inner" id="dialog-content"></div>
+      <button class="dialog-close" aria-label="关闭窗口">×</button>
+    </dialog>
+    <div class="toast" id="toast" role="status" hidden></div>
+    <noscript
+      ><p class="noscript">请开启 JavaScript 来玩「京都一景」。</p></noscript
+    >
+  </body>
+</html>
