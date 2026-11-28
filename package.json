@@ -1,0 +1,14 @@
+{
+  "name": "kyotooo-games",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "check": "node --check games/kyoto-daily/app.js && node --check games/kyoto-daily/game.js && node --check server.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
